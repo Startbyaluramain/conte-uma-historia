@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UMA HISTÓRIA PARA CONTAR 🎴</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 id="titulo">UMA HISTÓRIA PARA CONTAR 🎴</h1>
+    <div id="inicio" class="card">
+        <p>CLIQUE NO BOTÃO ABAIXO PARA SORTEAR UMA HISTÓRIA E UMA FORMA DE CONTAR.</p>
+        <p>VOCÊ PODE SORTEAR QUANTAS VEZES QUISER!</p>
+        <button id="sortearBtn" class="botao-circular sortear-btn">🎲<br>SORTEAR</button>
+    </div>
+
+    <div id="resultado" class="card resultado">
+        <h2>RESULTADO</h2>
+        <div class="historia" id="historia">HISTÓRIA: ...</div>
+        <div class="forma" id="forma">
+            <span class="emoji">🎭</span>
+            <div id="formaNome">EXPRESSÕES CORPORAIS (MÍMICA)</div>
+        </div>
+        <div class="botoes-acao">
+            <button id="sortearBtn2" class="botao-circular sortear-btn">🔄<br>SORTEAR</button>
+            <button id="ouvirBtn" class="botao-circular ouvir-btn">🔊<br>OUVIR</button>
+        </div>
+
+    </div>
+
+    <!-- Som da roleta -->
+    <audio id="roleta-som" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_d37855e3cc.mp3"
+        preload="auto"></audio>
+    <p class="disclaimer"><strong>Este projeto foi desenvolvido exclusivamente para fins pedagógicos, com o objetivo de
+            apoiar atividades educativas e promover o aprendizado de forma lúdica e interativa.</strong></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
